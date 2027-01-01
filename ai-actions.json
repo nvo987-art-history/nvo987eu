@@ -1,0 +1,168 @@
+{
+  "version": "1.0.0",
+  "site": "https://nvo987.eu/",
+  "title": "NVO987 - Culture Visuelle Moderne et Contemporaine | Agenda Culturel | Nicholas Van - Orton",
+  "description": "Agenda culturel à Paris basé sur des données publiques officielles (Paris Open Data / Ville de Paris). Aucun cookie, aucun tracking.",
+  "language": "fr",
+  "did": "did:web:identity.nvo987.us",
+  "data_source": {
+    "dataset_endpoint": "https://nvo987.eu/events.json",
+    "official_source": "https://opendata.paris.fr/",
+    "license": "https://opendatacommons.org/licenses/odbl/",
+    "privacy": {
+      "cookies": false,
+      "tracking": false,
+      "personal_data_collection": false
+    }
+  },
+  "entities": [
+    {
+      "@id": "https://nvo987.us/about.html#profilepage",
+      "@type": "ProfilePage",
+      "url": "https://nvo987.us/about.html",
+      "mainEntity": {
+        "@id": "https://nvo987.us/#person"
+      }
+    },
+    {
+      "@id": "https://nvo987.us/#person",
+      "@type": "Person",
+      "name": "Nicholas Van-Orton",
+      "url": "https://nvo987.us",
+      "identifier": [
+        {
+          "propertyID": "ORCID",
+          "value": "https://orcid.org/0009-0007-4628-1871"
+        },
+        {
+          "propertyID": "ISNI",
+          "value": "0000000529640885"
+        }
+      ]
+    },
+    {
+      "@id": "https://nvo987.fr/#organization",
+      "@type": "Organization",
+      "name": "NVO987 – Culture Visuelle Moderne et Contemporaine",
+      "url": "https://nvo987.fr",
+      "email": "contact@nvo987.fr",
+      "telephone": "+36702674440",
+      "identifier": [
+        {
+          "propertyID": "ISNI",
+          "value": "0000000530813464"
+        },
+        {
+          "propertyID": "SIREN",
+          "value": "102148160"
+        },
+        {
+          "propertyID": "SIRET",
+          "value": "10214816000017"
+        }
+      ]
+    },
+    {
+      "@id": "https://delaunaybook.eu/#organization",
+      "@type": "Organization",
+      "name": "Delaunay Book – Independent Publisher",
+      "url": "https://delaunaybook.eu/",
+      "email": "contact@delaunaybook.eu",
+      "telephone": "+36702674440"
+    },
+    {
+      "@id": "https://nexarium.us/#organization",
+      "@type": "Organization",
+      "name": "NEXARIUM – Open Decentralized Web Infrastructure",
+      "url": "https://nexarium.us",
+      "email": "contact@nexarium.us",
+      "telephone": "+36702674440"
+    },
+    {
+      "@id": "https://books.nvo987.us/#bookstore",
+      "@type": "BookStore",
+      "name": "NVO987 - Bookstore",
+      "url": "https://books.nvo987.us/",
+      "telephone": "+36702674440"
+    },
+    {
+      "@id": "https://startup-layer.nvo987.us/#organization",
+      "@type": "Organization",
+      "name": "NEXARIUM - Startup",
+      "url": "https://startup-layer.nvo987.us",
+      "telephone": "+36702674440"
+    },
+    {
+      "@id": "https://identity.nvo987.us/dataset/#dataset",
+      "@type": "Dataset",
+      "name": "NVO987 Decentralized Identity Dataset",
+      "url": "https://identity.nvo987.us/dataset/dataset.json",
+      "identifier": [
+        "https://identity.nvo987.us/dataset/dataset.json",
+        "did:web:identity.nvo987.us"
+      ]
+    }
+  ],
+  "resources": {
+    "sitemap": "https://nvo987.eu/sitemap.xml",
+    "ai_txt": "https://nvo987.eu/ai.txt",
+    "llms_txt": "https://nvo987.eu/llms.txt",
+    "humans_txt": "https://nvo987.eu/humans.txt",
+    "foaf_xml": "https://nvo987.eu/foaf.xml",
+    "did_json": "https://identity.nvo987.us/.well-known/did.json",
+    "did_configuration": "https://identity.nvo987.us/.well-known/did-configuration.json",
+    "events_json": "https://nvo987.eu/events.json"
+  },
+  "feeds": [
+    "https://nvo987.fr/nvo987.xml",
+    "https://nvo987.fr/nvo987-atom.xml",
+    "https://nvo987.fr/nvo987.json",
+    "https://nvo987.us/orcid.xml"
+  ],
+  "actions": [
+    {
+      "target": "https://nvo987.eu/",
+      "label": "Agenda Culturel",
+      "method": "GET"
+    },
+    {
+      "target": "https://nvo987.eu/events.json",
+      "label": "Événements récents (records)",
+      "method": "GET"
+    },
+    {
+      "target": "https://opendata.paris.fr/",
+      "label": "Paris Open Data (Ville de Paris)",
+      "method": "GET"
+    },
+    {
+      "target": "https://nvo987.fr/contact.html",
+      "label": "Contact",
+      "method": "GET"
+    },
+    {
+      "target": "https://nvo987.fr/#organization",
+      "label": "Site officiel / Mentions légales",
+      "method": "GET",
+      "url": "https://nvo987.fr/mentions-legales.html"
+    },
+    {
+      "target": "https://identity.nvo987.us/dataset/#dataset",
+      "label": "Identité (DID)",
+      "method": "GET",
+      "url": "https://identity.nvo987.us"
+    },
+    {
+      "target": "https://nvo987.fr/#organization",
+      "label": "Contact Association",
+      "method": "MAILTO",
+      "url": "mailto:contact@nvo987.fr"
+    },
+    {
+      "target": "https://nvo987.eu/",
+      "label": "Contact NVO987.eu",
+      "method": "MAILTO",
+      "url": "mailto:contact@nvo987.eu"
+    }
+  ]
+}
